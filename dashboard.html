@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - TeamUp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TeamUp</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+
+    <aside class="sidebar">
+      <h3>My Dashboard</h3>
+      <ul>
+        <li><a href="dashboard.html" class="active">Overview</a></li>
+        <li><a href="profile.html">My Profile</a></li>
+        <li><a href="students.html">Students</a></li>
+        <li><a href="#myProjectsPanel">My Projects</a></li>
+        <li><a href="explore.html">Explore</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-main">
+      <h1 id="welcomeTitle">Welcome back, Student!</h1>
+      <p class="subtitle">Here is a summary of your TeamUp activity.</p>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-number" id="statSkills">0</div>
+          <div class="stat-label">Skills added</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statProjects">0</div>
+          <div class="stat-label">Projects posted</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="statStudents">0</div>
+          <div class="stat-label">Students in this browser</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Join requests</div>
+        </div>
+      </div>
+
+      <section class="panel">
+        <h2>Your profile</h2>
+        <p id="profileStatus">You haven't created a profile yet. Add your skills so other students can find you.</p>
+        <div class="progress" id="profileProgress" hidden>
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <a href="profile.html" class="btn-primary" id="profileLink">Create my profile</a>
+      </section>
+
+      <section class="panel" id="myProjectsPanel">
+        <h2>Your projects</h2>
+        <div id="myProjects">
+          <p>You haven't posted any projects yet.</p>
+        </div>
+        <a href="post-project.html" class="btn-primary">Post a Project</a>
+      </section>
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 TeamUp. Connect. Collaborate. Create.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

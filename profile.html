@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - TeamUp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TeamUp</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>My Student Profile</h1>
+      <p>Tell other students what you know and what you want to build.</p>
+      <a href="students.html" class="btn">View all students</a>
+    </section>
+
+    <section class="page-content">
+
+      <div id="myProfileCard" class="my-card-wrap"></div>
+
+      <h2 id="formTitle" class="form-title">Create your profile</h2>
+
+      <form id="profileForm" class="profile-form" novalidate>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Asha Reddy">
+          </div>
+
+          <div class="field">
+            <label for="college">College name</label>
+            <input type="text" id="college" name="college" placeholder="ABC Institute of Technology">
+          </div>
+
+          <div class="field">
+            <label for="branch">Branch</label>
+            <select id="branch" name="branch">
+              <option value="">Select your branch</option>
+              <option value="CSE">CSE</option>
+              <option value="IT">IT</option>
+              <option value="ECE">ECE</option>
+              <option value="EEE">EEE</option>
+              <option value="Mechanical">Mechanical</option>
+              <option value="Civil">Civil</option>
+              <option value="AI and ML">AI and ML</option>
+              <option value="Data Science">Data Science</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="year">Year of study</label>
+            <select id="year" name="year">
+              <option value="">Select your year</option>
+              <option value="1">1st year</option>
+              <option value="2">2nd year</option>
+              <option value="3">3rd year</option>
+              <option value="4">4th year</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="skills">Technical skills</label>
+          <input type="text" id="skills" name="skills" placeholder="HTML, CSS, React, MongoDB">
+          <span class="help">Separate skills with commas.</span>
+        </div>
+
+        <fieldset class="field">
+          <legend>Programming languages known</legend>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="languages" value="Python"> Python</label>
+            <label><input type="checkbox" name="languages" value="Java"> Java</label>
+            <label><input type="checkbox" name="languages" value="C"> C</label>
+            <label><input type="checkbox" name="languages" value="C++"> C++</label>
+            <label><input type="checkbox" name="languages" value="JavaScript"> JavaScript</label>
+            <label><input type="checkbox" name="languages" value="Other"> Other</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="interests">Areas of interest</label>
+          <input type="text" id="interests" name="interests" placeholder="Web development, Machine learning">
+          <span class="help">Separate interests with commas.</span>
+        </div>
+
+        <fieldset class="field">
+          <legend>Preferred project domains</legend>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="domains" value="Web Development"> Web Development</label>
+            <label><input type="checkbox" name="domains" value="AI / ML"> AI / ML</label>
+            <label><input type="checkbox" name="domains" value="Mobile Apps"> Mobile Apps</label>
+            <label><input type="checkbox" name="domains" value="Cybersecurity"> Cybersecurity</label>
+            <label><input type="checkbox" name="domains" value="IoT"> IoT</label>
+            <label><input type="checkbox" name="domains" value="Data Science"> Data Science</label>
+            <label><input type="checkbox" name="domains" value="Healthcare"> Healthcare</label>
+            <label><input type="checkbox" name="domains" value="Education"> Education</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="inline-check">
+            <input type="checkbox" id="lookingForTeam" name="lookingForTeam">
+            I am currently looking for a team
+          </label>
+        </div>
+
+        <p id="formMessage" class="form-message" role="alert"></p>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Save Profile</button>
+          <button type="reset" class="btn-secondary">Clear Form</button>
+          <button type="button" id="deleteProfileBtn" class="btn-danger" hidden>Delete Profile</button>
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 TeamUp. Connect. Collaborate. Create.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

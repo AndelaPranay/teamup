@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post a Project - TeamUp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TeamUp</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Post a Project or Hackathon Team</h1>
+      <p>Describe your idea and the skills your team needs.</p>
+      <a href="explore.html" class="btn">Back to Explore</a>
+    </section>
+
+    <section class="page-content">
+
+      <div id="profileNotice" class="notice" hidden>
+        <strong>Create your profile first.</strong>
+        Projects are linked to your profile so teammates know who posted them.
+        <a href="profile.html">Create my profile</a>
+      </div>
+
+      <h2 id="formTitle" class="form-title">Create a new post</h2>
+
+      <form id="projectForm" class="profile-form" novalidate>
+
+        <div class="field">
+          <label for="projectTitle">Project title</label>
+          <input type="text" id="projectTitle" name="projectTitle" maxlength="80" placeholder="AI-Based Attendance System">
+        </div>
+
+        <div class="field">
+          <label for="projectDescription">Description</label>
+          <textarea id="projectDescription" name="projectDescription" rows="5" maxlength="500" placeholder="What are you building and why? What will teammates work on?"></textarea>
+          <span class="help">Between 20 and 500 characters.</span>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="projectType">Project type</label>
+            <select id="projectType" name="projectType">
+              <option value="">Select a type</option>
+              <option value="College Project">College Project</option>
+              <option value="Hackathon">Hackathon</option>
+              <option value="Coding Competition">Coding Competition</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="projectDomain">Project domain</label>
+            <select id="projectDomain" name="projectDomain">
+              <option value="">Select a domain</option>
+              <option value="Web Development">Web Development</option>
+              <option value="AI / ML">AI / ML</option>
+              <option value="Mobile Apps">Mobile Apps</option>
+              <option value="Cybersecurity">Cybersecurity</option>
+              <option value="IoT">IoT</option>
+              <option value="Data Science">Data Science</option>
+              <option value="Healthcare">Healthcare</option>
+              <option value="Education">Education</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="projectLevel">Experience level required</label>
+            <select id="projectLevel" name="projectLevel">
+              <option value="">Select a level</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+              <option value="Any level">Any level</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="teamSize">Teammates required</label>
+            <input type="number" id="teamSize" name="teamSize" min="1" max="10" value="2">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="projectSkills">Required technical skills</label>
+          <input type="text" id="projectSkills" name="projectSkills" placeholder="Python, Machine Learning, HTML, CSS">
+          <span class="help">Separate skills with commas (up to 15).</span>
+        </div>
+
+        <p id="formMessage" class="form-message" role="alert"></p>
+
+        <div class="form-actions">
+          <button type="submit" id="submitBtn" class="btn-primary">Post Project</button>
+          <button type="reset" class="btn-secondary">Clear Form</button>
+          <a href="explore.html" id="afterPostLink" class="btn-secondary" hidden>View on Explore</a>
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 TeamUp. Connect. Collaborate. Create.</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

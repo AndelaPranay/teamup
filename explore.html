@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore - TeamUp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TeamUp</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="explore.html" class="active">Explore</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Explore Projects and Hackathons</h1>
+      <p>Find teams that need your skills.</p>
+      <div class="header-actions">
+        <a href="post-project.html" class="btn">Post a Project</a>
+        <a href="dashboard.html" class="btn">My Dashboard</a>
+      </div>
+    </section>
+
+    <section class="page-content wide">
+
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search by title or technology (e.g. React)" aria-label="Search projects">
+
+        <select id="typeFilter" aria-label="Filter by project type">
+          <option value="">All types</option>
+          <option value="College Project">College Project</option>
+          <option value="Hackathon">Hackathon</option>
+          <option value="Coding Competition">Coding Competition</option>
+        </select>
+
+        <select id="skillFilter" aria-label="Filter by required skill">
+          <option value="">All skills</option>
+        </select>
+
+        <select id="sortSelect" aria-label="Sort projects">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="title">Title A to Z</option>
+          <option value="teammates">Most teammates needed</option>
+        </select>
+
+        <button type="button" id="clearFilters" class="btn-secondary">Clear</button>
+      </div>
+
+      <p id="resultCount" class="result-count"></p>
+
+      <div id="projectGrid" class="project-grid"></div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 TeamUp. Connect. Collaborate. Create.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/explore.js"></script>
+</body>
+</html>
